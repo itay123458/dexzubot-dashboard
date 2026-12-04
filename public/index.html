@@ -382,10 +382,11 @@
                   <label class="check-row"><input id="launcher-tiers-enabled" type="checkbox"><span>Use this server for launcher tiers</span></label>
                   <label for="launcher-premium-role">Premium role</label><select id="launcher-premium-role"><option value="">No role</option></select>
                   <label for="launcher-kingdom-role">Kingdom role</label><select id="launcher-kingdom-role"><option value="">No role</option></select>
+                  <label for="launcher-dev-role">Dev role</label><select id="launcher-dev-role"><option value="">No role</option></select>
                   <div class="card-actions"><span id="launcher-tiers-status" role="status">Loading tier settings…</span><button type="submit">Save tiers</button></div>
                 </fieldset>
               </form>
-              <p>Free is the default. If a member has roles in several enabled servers, the highest tier wins. Changes apply to their next game ticket.</p>
+              <p>Free is the default. Premium, Kingdom, then Dev have increasing priority. A member's highest tier across enabled servers wins. Changes apply to their next game ticket.</p>
               <details><summary>Discord commands</summary><p>Use <code>/launcher-tier enable</code>, <code>disable</code>, <code>set</code>, <code>clear</code>, or <code>status</code> in any server where the bot is installed. Manage Server permission is required.</p></details>
             </article>
             <article class="card operations-card"><div class="card-head"><div><h2>Live Diagnostics</h2><p>DexzuBot checks required Discord and database access every five minutes.</p></div></div><div id="operations-health" class="operations-list"></div></article>
